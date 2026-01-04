@@ -1,0 +1,5 @@
+# Mock IP to Country mappings
+192.168.0.0/16,US,United States,California,San Francisco,37.7749,-122.4194
+10.0.0.0/8,US,United States,New York,New York,40.7128,-74.0060
+172.16.0.0/12,GB,United Kingdom,England,London,51.5074,-0.1278
+8.8.8.0/24,US,United States,California,Mountain View,37.4056,-122.0775
